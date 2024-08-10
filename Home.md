@@ -16,7 +16,7 @@ Welcome to the MISW4202-202414-Grupo017 wiki!
 ### Requisitos de Calidad
 
 | ID: EC001: Latencia | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
-|-------|------------------|----------------------|
+|-------|------------------|----------------------
 | Fuente    | Gestor que atiende la llamada.     | 
 | Estímulo    | Solicitud de consulta de la vista 360 con el número de identificación del usuario.      | 
 | Artefacto    | Sistema AB Call.    | 
