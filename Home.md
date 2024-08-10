@@ -15,93 +15,96 @@ Welcome to the MISW4202-202414-Grupo017 wiki!
 
 ### Requisitos de Calidad
 
-| ID: EC001: Latencia | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
+| ID: EC001: Disponibilidad | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
 |-------|--------------------------------------|------------------------------------------------|
 | Fuente    | Gestor que atiende la llamada.     | 
 | Estímulo    | Solicitud de consulta de la vista 360 con el número de identificación del usuario.      | 
 | Artefacto    | Sistema AB Call.    | 
 | Ambiente    | Operación normal con tráfico moderado.     | 
-| Respuesta    |  correcta vista 360 con el resumen de los productos y servicios del usuario.      | 
-| Medida de la Respuesta    | La carga de toda esta información debe ocurrir en menos de 1.5 segundos a partir del momento en el que el usuario da su número de identificación     |
+| Respuesta    |  Correcta vista 360 con el resumen de los productos y servicios del usuario.      | 
+| Medida de la Respuesta    | Disponibilidad del 99,99 de productos y servicios, resumen de actividad en las redes sociales del usuario.     |
 
-| ID: EC002: Disponibilidad | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
+| ID: EC002: Latencia | Título:Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
 |-------|--------------------------------------|------------------------------------------------|
 | Fuente    | Gestor que atiende la llamada.    | 
-| Estímulo    | Puntualidad      | 
+| Estímulo    | Solicitud de consulta de la vista 360 con el número de identificación del usuario.      | 
 | Artefacto    | Sistema AB Call.     | 
 | Ambiente    | Operación normal con tráfico moderado.     | 
-| Respuesta    | Puntualidad      | 
-| Medida de la Respuesta    | Puntualidad      |
+| Respuesta    | |  Correcta vista 360 con el resumen de los productos y servicios del usuario.      | 
+| Medida de la Respuesta    | La carga de toda esta información debe ocurrir en menos de 1.5 segundos bajo alta demanda a partir del momento en el que el usuario da su número de identificación.     |
 
-| ID: EC003: Disponibilidad | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
+| ID: EC003: Seguridad | Título: Creacion de cliente según su categorización  |                                                                                                                                                                                                                                                     |
 |-------|--------------------------------------|------------------------------------------------|
 | Fuente    | Gestor que atiende la llamada.    | 
-| Estímulo    | Puntualidad      | 
+| Estímulo    | Solicitud de creación de cliente de acuerdo al tipo. |
 | Artefacto    | Sistema AB Call.    | 
 | Ambiente    | Operación normal con tráfico moderado.     |  
-| Respuesta    | Puntualidad      | 
-| Medida de la Respuesta    | Puntualidad      |
+| Respuesta    | Guardar la información del cliente según la clasificación de este. |
+| Medida de la Respuesta    | Seguridad de la información grata rizar el cliente que no será reproducida o compartida. |
 
-| ID: EC004: Disponibilidad | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
+| ID: EC004: Latencia | Título:Recepción de llamadas.  |                                                                                                                                                                                                                                                     |
 |-------|--------------------------------------|------------------------------------------------|
-| Fuente    | Gestor que atiende la llamada.    | 
-| Estímulo    | Puntualidad      | 
+| Fuente    |  Gestor que atiende la llamada.    | 
+| Estímulo    | Contestación de las llamadas. | 
 | Artefacto    | Sistema AB Call.      | 
 | Ambiente    | Operación normal con tráfico moderado.     | 
-| Respuesta    | Puntualidad      | 
-| Medida de la Respuesta    | Puntualidad      |
+| Respuesta    | Gestión de la llamada en el sistema. |
+| Medida de la Respuesta    |  Recepción de 100 en aproximadamente 1 minuto pero debe estar en la capacidad de recibir 500 llamadas por minuto pese a carga aumentada.  |
 
-| ID: EC005: Disponibilidad | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
+| ID: EC005: Latencia | Título: Recepción de PQRs por email automáticamente.  |                                                                                                                                                                                                                                                     |
 |-------|--------------------------------------|------------------------------------------------|
-| Fuente    | Gestor que atiende la llamada.    | 
-| Estímulo    | Puntualidad      | 
-| Artefacto    | Sistema AB Call.     | 
-| Ambiente    | Operación normal con tráfico moderado.     | 
-| Respuesta    | Puntualidad      | 
-| Medida de la Respuesta    | Puntualidad      |
-
-| ID: EC006: Disponibilidad | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
-|-------|--------------------------------------|------------------------------------------------|
-| Fuente    | Gestor que atiende la llamada.     | 
-| Estímulo    | Puntualidad      | 
-| Artefacto    | Sistema AB Call.    | 
-| Ambiente    | Operación normal con tráfico moderado.     |  
-| Respuesta    | Puntualidad      | 
-| Medida de la Respuesta    | Puntualidad      |
-
-| ID: EC007: Disponibilidad | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
-|-------|--------------------------------------|------------------------------------------------|
-| Fuente    | Gestor que atiende la llamada.    | 
-| Estímulo    | Puntualidad      | 
-| Artefacto    | Sistema AB Call.     | 
-| Ambiente    | Operación normal con tráfico moderado.     | 
-| Respuesta    | Puntualidad      | 
-| Medida de la Respuesta    | Puntualidad      |
-
-| ID: EC008: Disponibilidad | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
-|-------|--------------------------------------|------------------------------------------------|
-| Fuente    | Gestor que atiende la llamada.     | 
-| Estímulo    | Puntualidad      | 
-| Artefacto    | Sistema AB Call.     | 
-| Ambiente    | Operación normal con tráfico moderado.     | 
-| Respuesta    | Puntualidad      | 
-| Medida de la Respuesta    | Puntualidad      |
-
-| ID: EC009: Disponibilidad | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
-|-------|--------------------------------------|------------------------------------------------|
-| Fuente    | Gestor que atiende la llamada.     | 
-| Estímulo    | Puntualidad      | 
-| Artefacto    | Sistema AB Call      | 
-| Ambiente    | Operación normal con tráfico moderado.     | 
-| Respuesta    | Puntualidad      | 
-| Medida de la Respuesta    | Puntualidad      |
-
-| ID: EC010: Disponibilidad | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
-|-------|--------------------------------------|------------------------------------------------|
-| Fuente    | Gestor que atiende la llamada.    | 
-| Estímulo    | Puntualidad      | 
+| Fuente    | Aplicación de gestión de correos unido a un sistema automático de recepción de emails.     | 
+| Estímulo    | Llegada del correo de PQR. | 
 | Artefacto    | Sistema AB Call.      | 
 | Ambiente    | Operación normal con tráfico moderado.     | 
-| Respuesta    | Puntualidad      | 
-| Medida de la Respuesta    | Puntualidad      |
+| Respuesta    | Gestión de la llamada en el sistema. |
+| Medida de la Respuesta    |  El procesamiento del email se debe realizar en menos de 0.5 segundo pese haya alta demanda.  |
+
+
+| ID: EC006: Disponibilidad | Título:Recepción de llamadas.  |                                                                                                                                                                                                                                                     |
+|-------|--------------------------------------|------------------------------------------------|
+| Fuente    |  Gestor que atiende la llamada.    | 
+| Estímulo    | Contestación de las llamadas. | 
+| Artefacto    | Sistema AB Call.      | 
+| Ambiente    | Operación normal con tráfico moderado.     | 
+| Respuesta    | Gestión de la llamada en el sistema. |
+| Medida de la Respuesta    |  ABCall debe garantizar una alta disponibilidad 7x24x365 en todos los canales de comunicación posibles.  |
+
+| ID: EC007: Latencia | Título: Generación de facturación.  |                                                                                                                                                                                                                                                     |
+|-------|--------------------------------------|------------------------------------------------|
+| Fuente    | Usuario o Cliente.    | 
+| Estímulo    | Solicitud de la generación de facturación.     | 
+| Artefacto    | Sistema AB Call.     | 
+| Ambiente    | Operación normal con tráfico moderado.     | 
+| Respuesta    | Generación exitosa de facturación con la mensualidad y cargos adicionales.     | 
+| Medida de la Respuesta    |  El detalle de la facturación debe mostrarse en menos de 2 segundos inclusive cuando haya alta demanda. |
+
+
+
+| ID: EC008: Latencia | Título: Titulo:Búsqueda de audio o video.  |                                                                                                                                                                                                                                                     |
+|-------|--------------------------------------|------------------------------------------------|
+| Fuente    | Gestor que atiende la llamada.     | 
+| Estímulo    | Realizar la búsqueda de un audio o video en el sistema.    | 
+| Artefacto    | Sistema AB Call.     | 
+| Ambiente    | Operación normal con tráfico moderado.     | 
+| Respuesta    | Se muestra el resultado de la búsqueda de el o los audios o videos. |
+| Medida de la Respuesta    | El resultado del audio o video debe mostrarse en menos de 2 segundos inclusive cuando haya alta demanda |
+
+| ID: EC009: Disponibilidad | Título: Generación de facturación.  |                                                                                                                                                                                                                                                     |
+|-------|--------------------------------------|------------------------------------------------|
+| Fuente    | Usuario o Cliente.    | 
+| Estímulo    | Solicitud de la generación de facturación.     | 
+| Artefacto    | Sistema AB Call.     | 
+| Ambiente    | Operación normal con tráfico moderado.     | 
+| Respuesta    | Generación exitosa de facturación con la mensualidad y cargos adicionales.     | 
+| Medida de la Respuesta    |  Disponibilidad del 99,99 del total de incidentes reportados desde el último corte y hasta el momento de la solicitud. Así como el subtotal adeudado por cada canal.  |
+
+| ID: EC010: Latencia | Título: Titulo:Generación de informes con el filtro deseado.  |                                                                                                                                                                                                                                                     |
+|-------|--------------------------------------|------------------------------------------------|
+| Fuente    | Usuario o Cliente.    | 
+| Estímulo    | Solicitud de generación de informe con el filtro deseado.     | 
+| Artefacto    | Sistema AB Call.      | 
+| Ambiente    | Operación normal con tráfico moderado.     | 
+| Respuesta    | Generación exitosa del informe con los filtros aplicados. |
+| Medida de la Respuesta    | Procesar 50 reportes por minuto pero se debe poder generar 100 reportes por minuto por periodos de un 30 minutos. |
 
