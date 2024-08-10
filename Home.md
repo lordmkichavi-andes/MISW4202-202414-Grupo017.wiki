@@ -30,7 +30,7 @@ Welcome to the MISW4202-202414-Grupo017 wiki!
 | Estímulo    | Solicitud de consulta de la vista 360 con el número de identificación del usuario.      | 
 | Artefacto    | Sistema AB Call.     | 
 | Ambiente    | Operación normal con tráfico moderado.     | 
-| Respuesta    | |  Correcta vista 360 con el resumen de los productos y servicios del usuario.      | 
+| Respuesta    | Correcta vista 360 con el resumen de los productos y servicios del usuario.      | 
 | Medida de la Respuesta    | La carga de toda esta información debe ocurrir en menos de 1.5 segundos bajo alta demanda a partir del momento en el que el usuario da su número de identificación.     |
 
 | ID: EC003: Seguridad | Título: Creacion de cliente según su categorización  |                                                                                                                                                                                                                                                     |
