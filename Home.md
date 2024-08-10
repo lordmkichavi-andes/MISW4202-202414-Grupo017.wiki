@@ -25,7 +25,7 @@ Welcome to the MISW4202-202414-Grupo017 wiki!
 | Medida de la Respuesta    | La carga de toda esta información debe ocurrir en menos de 1.5 segundos a partir del momento en el que el usuario da su número de identificación     |
 
 | ID: EC002: Disponibilidad | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
-|-------|------------------|
+|-------|--------------------------------------|------------------------------------------------|
 | Fuente    | Gestor que atiende la llamada.    | 
 | Estímulo    | Puntualidad      | 
 | Artefacto    | Sistema AB Call.     | 
@@ -34,7 +34,7 @@ Welcome to the MISW4202-202414-Grupo017 wiki!
 | Medida de la Respuesta    | Puntualidad      |
 
 | ID: EC003: Disponibilidad | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
-|-------|------------------|
+|-------|--------------------------------------|------------------------------------------------|
 | Fuente    | Gestor que atiende la llamada.    | 
 | Estímulo    | Puntualidad      | 
 | Artefacto    | Sistema AB Call.    | 
@@ -43,7 +43,7 @@ Welcome to the MISW4202-202414-Grupo017 wiki!
 | Medida de la Respuesta    | Puntualidad      |
 
 | ID: EC004: Disponibilidad | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
-|-------|------------------|
+|-------|--------------------------------------|------------------------------------------------|
 | Fuente    | Gestor que atiende la llamada.    | 
 | Estímulo    | Puntualidad      | 
 | Artefacto    | Sistema AB Call.      | 
@@ -52,7 +52,7 @@ Welcome to the MISW4202-202414-Grupo017 wiki!
 | Medida de la Respuesta    | Puntualidad      |
 
 | ID: EC005: Disponibilidad | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
-|-------|------------------|
+|-------|--------------------------------------|------------------------------------------------|
 | Fuente    | Gestor que atiende la llamada.    | 
 | Estímulo    | Puntualidad      | 
 | Artefacto    | Sistema AB Call.     | 
@@ -61,7 +61,7 @@ Welcome to the MISW4202-202414-Grupo017 wiki!
 | Medida de la Respuesta    | Puntualidad      |
 
 | ID: EC006: Disponibilidad | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
-|-------|------------------|
+|-------|--------------------------------------|------------------------------------------------|
 | Fuente    | Gestor que atiende la llamada.     | 
 | Estímulo    | Puntualidad      | 
 | Artefacto    | Sistema AB Call.    | 
@@ -70,7 +70,7 @@ Welcome to the MISW4202-202414-Grupo017 wiki!
 | Medida de la Respuesta    | Puntualidad      |
 
 | ID: EC007: Disponibilidad | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
-|-------|------------------|
+|-------|--------------------------------------|------------------------------------------------|
 | Fuente    | Gestor que atiende la llamada.    | 
 | Estímulo    | Puntualidad      | 
 | Artefacto    | Sistema AB Call.     | 
@@ -79,7 +79,7 @@ Welcome to the MISW4202-202414-Grupo017 wiki!
 | Medida de la Respuesta    | Puntualidad      |
 
 | ID: EC008: Disponibilidad | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
-|-------|------------------|
+|-------|--------------------------------------|------------------------------------------------|
 | Fuente    | Gestor que atiende la llamada.     | 
 | Estímulo    | Puntualidad      | 
 | Artefacto    | Sistema AB Call.     | 
@@ -88,7 +88,7 @@ Welcome to the MISW4202-202414-Grupo017 wiki!
 | Medida de la Respuesta    | Puntualidad      |
 
 | ID: EC009: Disponibilidad | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
-|-------|------------------|
+|-------|--------------------------------------|------------------------------------------------|
 | Fuente    | Gestor que atiende la llamada.     | 
 | Estímulo    | Puntualidad      | 
 | Artefacto    | Sistema AB Call      | 
@@ -97,7 +97,7 @@ Welcome to the MISW4202-202414-Grupo017 wiki!
 | Medida de la Respuesta    | Puntualidad      |
 
 | ID: EC010: Disponibilidad | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
-|-------|------------------|
+|-------|--------------------------------------|------------------------------------------------|
 | Fuente    | Gestor que atiende la llamada.    | 
 | Estímulo    | Puntualidad      | 
 | Artefacto    | Sistema AB Call.      | 
