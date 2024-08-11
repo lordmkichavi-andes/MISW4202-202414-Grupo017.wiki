@@ -1,5 +1,5 @@
 Welcome to the MISW4202-202414-Grupo017 wiki!
-# MISW4202-202414-Grupo017 - Arquitectura Ágiles de Software - Wiki
+# MISW4202-202414-Grupo016 - Arquitectura Ágiles de Software - Wiki
 
 ## Semana 1
 
