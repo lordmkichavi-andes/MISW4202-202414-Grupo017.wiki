@@ -14,8 +14,7 @@ Welcome to the MISW4202-202414-Grupo017 wiki!
 
 
 ### Requisitos de Calidad
-
-| ID: EC001: Disponibilidad | Título: Consulta de información del Cliente  |                                                                                                                                                                                                                                                     |
+                                                                                                                                                                                                                          |
 |-------|--------------------------------------|------------------------------------------------|
 | Fuente    | Gestor que atiende la llamada.     | 
 | Estímulo    | Solicitud de consulta de la vista 360 con el número de identificación del usuario.      | 
@@ -108,3 +107,8 @@ Welcome to the MISW4202-202414-Grupo017 wiki!
 | Respuesta    | Generación exitosa del informe con los filtros aplicados. |
 | Medida de la Respuesta    | Procesar 50 reportes por minuto pero se debe poder generar 100 reportes por minuto por periodos de un 30 minutos. |
 
+### Historias de usuario seleccionadas: iteración 1
+
+| Identificador          | Nombre       | Resumen     | 
+|------------------------|--------------|-------------|
+|[HU01] | Consultar información del Cliente. | Como gestor que atiende la llamada cuando realice una solicitud de consulta de la vista 360 con el número de identificación del usuario dado que el sistema opera normalmente quiero ver una correcta vista 360 con el resumen de los productos y servicios del usuario para identificar el tipo de usuario en la clasificación correspondiente Esto debe suceder debe ocurrir en menos de 1.5 segundos. |    
