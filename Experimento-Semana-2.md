@@ -14,8 +14,7 @@ Este proyecto está diseñado para gestionar los datos personales de usuarios en
    - [Orquestador de Seguridad](#orquestador-de-seguridad)
    - [API Gateway](#api-gateway)
 3. [Pruebas de Seguridad](#pruebas-de-seguridad)
-4. [
-## Video de la presentación del experimento.](##)
+4. [Video de la presentación del experimento](#video-presentacion)
 
 ---
 
