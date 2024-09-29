@@ -13,6 +13,7 @@ Este proyecto implementa un sistema de gestión de incidentes basado en una arqu
 - Parámetros de Configuración
 - Ejecución del Sistema
 - Monitoreo y Logs
+- Video de la presentación del experimento.
 - Autor
 
 ## Descripción del Proyecto
@@ -97,6 +98,10 @@ Los servicios generan logs de sus actividades en la carpeta `logs/`. Los princip
 - **validador_incidentes.log**: Contiene los registros de validación de incidentes.
 - **api_gateway.log**: Registra las solicitudes entrantes al API Gateway y sus respuestas.
 - **experimento_logs.log**: Detalla los resultados de los experimentos ejecutados por el orquestador.
+
+## Video de la presentación del experimento.
+
+[video](https://www.youtube.com/watch?v=EDd7VhwoCS0)
 
 ## Autor
 Proyecto desarrollado por Joyce Blanco, Margarita Villafañe, Andres Renteria, Javier Fajardo.
